@@ -1,8 +1,12 @@
 {
   "name": "arnab-x-sql",
   "version": "1.0.0",
-  "description": "ARNAB × SQL — MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index",
+  "description": "ARNAB \u00d7 SQL \u2014 MVCC Snapshot-Isolated Relational SQL Engine & B+Tree Range Index",
   "type": "module",
-  "scripts": { "test": "node --test tests/*.test.mjs" },
-  "engines": { "node": ">=22" }
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tests/test_mvcc_guard.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }
